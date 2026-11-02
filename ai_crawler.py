@@ -16,8 +16,8 @@ import time
 
 # CONFIG:
 '''Email e senha que serão usados para fazer login no app inventor. O email deve ser o mesmo que você usa para acessar o App Inventor.'''
-GMAIL = "contates4313@gmail.com" # Email do Google usado para login no App Inventor.
-PASS = "UF5CSanC" # Senha do Google usada para login no App Inventor.
+GMAIL = "<Preencha com seu email aqui>" # Email do Google usado para login no App Inventor.
+PASS = "<Preencha com sua senha aqui>" # Senha do Google usada para login no App Inventor.
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 TEMP_ROOT = r"C:\temp\ai_crawler"
